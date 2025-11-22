@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:6ab1b1c6-9867-4afd-b588-04f541a1fd15",
+  "metadata": {
+    "timestamp": "2025-11-13T19:07:47.988Z",
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.0.2",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-1064577-ai-candidate",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-1064577-ai-candidate@1.0.0?sys_scope_id=72896bbf3b85fa105bbebffe23e45a40",
+      "description": "[BUILD AGENT GENERATED]:  Application permettant la soumission de candidatures avec analyse intelligente de CV grâce à Build Agent et Now Assist, incluant un portail candidat et un dashboard recruteur",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-1064577-ai-candidate@1.0.0?sys_scope_id=72896bbf3b85fa105bbebffe23e45a40"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-1064577-ai-candidate@1.0.0?sys_scope_id=72896bbf3b85fa105bbebffe23e45a40"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_1064577_ai_candi/x-1064577-ai-candidate/1.0.0/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-13 18:48:58</sys_created_on>
+        <sys_id>3a84f53b95f44d1098fac0ef59fbbad2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1064577_ai_candi/x-1064577-ai-candidate/1.0.0/bom.json</sys_name>
+        <sys_package display_value="Ai Candidate" source="x_1064577_ai_candi">72896bbf3b85fa105bbebffe23e45a40</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Ai Candidate">72896bbf3b85fa105bbebffe23e45a40</sys_scope>
+        <sys_update_name>sys_module_3a84f53b95f44d1098fac0ef59fbbad2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-13 18:48:58</sys_updated_on>
+    </sys_module>
+</record_update>

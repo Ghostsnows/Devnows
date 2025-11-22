@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "name": "x-1064577-ai-candidate",
+  "version": "1.0.0",
+  "description": "[BUILD AGENT GENERATED]:  Application permettant la soumission de candidatures avec analyse intelligente de CV grâce à Build Agent et Now Assist, incluant un portail candidat et un dashboard recruteur",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "now-sdk build",
+    "deploy": "now-sdk install",
+    "transform": "now-sdk transform",
+    "types": "now-sdk dependencies"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@servicenow/sdk": "4.0.2",
+    "@servicenow/glide": "26.0.1",
+    "eslint": "8.50.0",
+    "@servicenow/eslint-plugin-sdk-app-plugin": "4.0.2"
+  }
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_1064577_ai_candi/x-1064577-ai-candidate/1.0.0/package.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-13 18:48:58</sys_created_on>
+        <sys_id>763905540ec442f79cf927b93c807855</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1064577_ai_candi/x-1064577-ai-candidate/1.0.0/package.json</sys_name>
+        <sys_package display_value="Ai Candidate" source="x_1064577_ai_candi">72896bbf3b85fa105bbebffe23e45a40</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Ai Candidate">72896bbf3b85fa105bbebffe23e45a40</sys_scope>
+        <sys_update_name>sys_module_763905540ec442f79cf927b93c807855</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-13 18:48:58</sys_updated_on>
+    </sys_module>
+</record_update>

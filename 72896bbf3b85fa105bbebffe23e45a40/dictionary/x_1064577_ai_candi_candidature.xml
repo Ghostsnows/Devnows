@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="773baf733bc5fa105bbebffe23e45a35" label="Candidature" max_length="40" name="x_1064577_ai_candi_candidature" text_index="true" type="collection">
+        <element attributes="edge_encryption_enabled=true" display="true" label="Nom complet" mandatory="true" max_length="100" name="u_full_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Poste visé" mandatory="true" max_length="120" name="u_position" type="string"/>
+        <element label="Score d'adéquation" max_length="40" name="u_score" read_only="true" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="CV (Fichier joint)" mandatory="true" max_length="40" name="u_cv_attachment" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Résumé du feedback" max_length="4000" name="u_feedback" read_only="true" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Compétences extraites" max_length="1000" name="u_skills" read_only="true" type="string"/>
+        <element choice="1" default="soumis" label="État de la candidature" mandatory="true" max_length="40" name="u_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rejeté" sequence="2" value="rejete"/>
+                <element inactive_on_update="false" label="Retenu" sequence="3" value="retenu"/>
+                <element inactive_on_update="false" label="Soumis" sequence="0" value="soumis"/>
+                <element inactive_on_update="false" label="En cours" sequence="1" value="en_cours"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Adresse e-mail" mandatory="true" max_length="254" name="u_email" type="string"/>
+        <element label="Années d'expérience" max_length="40" name="u_experience_years" read_only="true" type="integer"/>
+    </element>
+</database>
